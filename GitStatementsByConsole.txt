@@ -1,0 +1,18 @@
+git init
+dotnet new gitignore
+git add .
+git commit -m "Initial commit - ASP.NET Core Web API template"
+
+
+git remote add origin https://github.com/<YOUR_USERNAME>/RealGitExample.git
+git branch -M main
+git push -u origin main
+
+
+git checkout -b feature/add-products
+
+
+
+git add .
+git commit -m "Add Products endpoint"
+git push origin feature/add-products
